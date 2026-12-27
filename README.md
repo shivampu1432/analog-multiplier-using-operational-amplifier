@@ -1,4 +1,4 @@
-# 2-Bit Binary Multiplier
+# Analog Multiplier Using Operational Amplifier
 
 A 2-bit binary multiplier circuit designed using an adder-based approach and simulated using **Cadence Virtuoso** and **Spectre**.
 
